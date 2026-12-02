@@ -1,10 +1,7 @@
-# 21 Legend Tracker
-
-Python 3.10+; recomendado Python 3.13 o 3.14 de python.org. 
 
 # 21 Legend Tracker
 
-Herramienta de recopilación y análisis de estadísticas para clanes de Clash Royale, desarrollada en Python utilizando la API oficial de Supercell.
+Herramienta de recopilación y análisis de estadísticas historicas y diarias para clanes de Clash Royale, desarrollada en Python utilizando la API oficial de Supercell.
 
 ## Rankings históricos
 
