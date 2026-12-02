@@ -1,0 +1,32 @@
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+
+# Generated data
+data/*.csv
+data/*.json
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+data/
