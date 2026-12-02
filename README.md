@@ -1,10 +1,10 @@
 # 21 Legend Tracker
 
-Clan 21 Legend: `#GGLV2CL`. Python 3.10+; recomendado Python 3.13 o 3.14 de python.org. Funciona en macOS y Fedora.
+Clan 21 Legend: `#GGLV2CL`. Python 3.10+; recomendado Python 3.13 o 3.14 de python.org. 
 
-## Instalar en macOS
+## Requisitos 
 
-1. Instala Python desde https://www.python.org/downloads/macos/ y VS Code desde https://code.visualstudio.com/.
+1. Python 
 2. Descomprime el ZIP, abre la carpeta `21-legend-tracker` con File > Open Folder en VS Code e instala la extensión Python de Microsoft (`ms-python.python`).
 3. Abre Terminal > New Terminal y ejecuta:
 
