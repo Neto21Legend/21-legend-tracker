@@ -1,6 +1,31 @@
 # 21 Legend Tracker
 
-Clan 21 Legend: `#GGLV2CL`. Python 3.10+; recomendado Python 3.13 o 3.14 de python.org. 
+Python 3.10+; recomendado Python 3.13 o 3.14 de python.org. 
+
+# 21 Legend Tracker
+
+Herramienta de recopilación y análisis de estadísticas para clanes de Clash Royale, desarrollada en Python utilizando la API oficial de Supercell.
+
+## Rankings históricos
+
+- 🏆 Mayor cantidad de victorias.
+- 💀 Mayor cantidad de derrotas.
+- 📊 Mayor porcentaje de victorias (Win Rate).
+- ⚔️ Mayor cantidad de partidas jugadas.
+
+## Rankings diarios
+
+- Mayor cantidad de partidas jugadas.
+- Mayor cantidad de derrotas.
+- Mayor racha de derrotas consecutivas.
+
+## Próximas funcionalidades
+
+- Almacenamiento de partidas en SQLite.
+- Recolección automática cada hora.
+- Rankings semanales y de temporada.
+- Generación automática de infografías.
+- Dashboard de estadísticas.
 
 ## Requisitos 
 
